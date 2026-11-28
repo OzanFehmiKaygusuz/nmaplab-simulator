@@ -2,7 +2,7 @@
 
 Ağ güvenliği, TLS/SSL sertifika doğrulama süreçleri ve Nmap keşif tekniklerini çevrimdışı, güvenli bir masaüstü laboratuvarında pratik etmek için geliştirilmiş Python (`tkinter`) uygulaması.
 
-> **Geliştirme Notu:** Bu proje, ağ güvenliği ve sızma testi pratikleri kapsamında yapay zekâ desteği (AI-assisted development) ile geliştirilmiş ve test edilmiştir. Tüm hedefler ve çıktılar tamamen simüle edilmiştir; gerçek ağ taraması yapmaz.
+> **Geliştirme Notu:** Bu proje, ağ güvenliği ve sızma testi pratikleri kapsamında yapay zekâ desteği (AI-assisted development) ile geliştirilmiş ve test edilmiştir. Tüm hedefler ve çıktılar tamamen simüle edilmiştir; gerçek ağ taraması yapmaz.(ai ile yapılmıştır.)
 
 ## Özellikler
 
