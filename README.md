@@ -19,8 +19,11 @@ Ağ güvenliği, TLS/SSL sertifika doğrulama süreçleri ve Nmap keşif teknikl
 
 Ek Python paketi gerektirmez; yalnızca **Python 3** (yerleşik `tkinter`) yeterlidir.
 
-[https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git]
-(https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git)
+```bash
+git clone [https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git](https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git)
+cd nmaplab-simulator
+python siber_lab_app.py
+```
 
 * **Windows Hızlı Başlatma:** `BASLAT.bat` dosyasına çift tıklayın.
 * **Tek Dosya `.exe` Derleme:** `EXE_OLUSTUR.bat` dosyasını çalıştırın (`dist/SiberLab.exe` oluşur).
