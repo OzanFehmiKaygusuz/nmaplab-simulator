@@ -1,4 +1,4 @@
-# SiberLab Masaüstü — TLS/MITM & Kali Nmap Pratik Simülatörü
+# nmapLab Masaüstü — TLS/MITM & Kali Nmap Pratik Simülatörü
 
 Ağ güvenliği, TLS/SSL sertifika doğrulama süreçleri ve Nmap keşif tekniklerini çevrimdışı, güvenli bir masaüstü laboratuvarında pratik etmek için geliştirilmiş Python (`tkinter`) uygulaması.
 
@@ -19,11 +19,8 @@ Ağ güvenliği, TLS/SSL sertifika doğrulama süreçleri ve Nmap keşif teknikl
 
 Ek Python paketi gerektirmez; yalnızca **Python 3** (yerleşik `tkinter`) yeterlidir.
 
-```bash
-git clone https://github.com/<kullanici-adin>/SiberLab-Masaustu.git
-cd SiberLab-Masaustu
-python siber_lab_app.py
-```
+[https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git]
+(https://github.com/OzanFehmiKaygusuz/nmaplab-simulator.git)
 
 * **Windows Hızlı Başlatma:** `BASLAT.bat` dosyasına çift tıklayın.
 * **Tek Dosya `.exe` Derleme:** `EXE_OLUSTUR.bat` dosyasını çalıştırın (`dist/SiberLab.exe` oluşur).
